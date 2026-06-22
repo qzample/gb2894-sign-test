@@ -1,0 +1,845 @@
+{
+  "total": 139,
+  "signs": [
+    {
+      "number": "1-01",
+      "name": "注意安全",
+      "category": "警告",
+      "page": 17
+    },
+    {
+      "number": "1-02",
+      "name": "当心火灾",
+      "category": "警告",
+      "page": 17
+    },
+    {
+      "number": "1-03",
+      "name": "当心爆炸",
+      "category": "警告",
+      "page": 17
+    },
+    {
+      "number": "1-04",
+      "name": "当心腐蚀",
+      "category": "警告",
+      "page": 18
+    },
+    {
+      "number": "1-05",
+      "name": "当心中毒",
+      "category": "警告",
+      "page": 18
+    },
+    {
+      "number": "1-06",
+      "name": "当心生物危害",
+      "category": "警告",
+      "page": 18
+    },
+    {
+      "number": "1-07",
+      "name": "当心触电",
+      "category": "警告",
+      "page": 18
+    },
+    {
+      "number": "1-08",
+      "name": "当心电缆",
+      "category": "警告",
+      "page": 19
+    },
+    {
+      "number": "1-09",
+      "name": "当心自动启动",
+      "category": "警告",
+      "page": 19
+    },
+    {
+      "number": "1-10",
+      "name": "当心机械伤人",
+      "category": "警告",
+      "page": 19
+    },
+    {
+      "number": "1-11",
+      "name": "当心塌方",
+      "category": "警告",
+      "page": 19
+    },
+    {
+      "number": "1-12",
+      "name": "当心冒顶",
+      "category": "警告",
+      "page": 20
+    },
+    {
+      "number": "1-13",
+      "name": "当心坑洞",
+      "category": "警告",
+      "page": 20
+    },
+    {
+      "number": "1-14",
+      "name": "当心落物",
+      "category": "警告",
+      "page": 20
+    },
+    {
+      "number": "1-15",
+      "name": "当心吊物",
+      "category": "警告",
+      "page": 20
+    },
+    {
+      "number": "1-16",
+      "name": "当心碰头",
+      "category": "警告",
+      "page": 21
+    },
+    {
+      "number": "1-17",
+      "name": "当心挤压",
+      "category": "警告",
+      "page": 21
+    },
+    {
+      "number": "1-18",
+      "name": "当心烫伤",
+      "category": "警告",
+      "page": 21
+    },
+    {
+      "number": "1-19",
+      "name": "当心伤手",
+      "category": "警告",
+      "page": 21
+    },
+    {
+      "number": "1-20",
+      "name": "当心夹手",
+      "category": "警告",
+      "page": 22
+    },
+    {
+      "number": "1-21",
+      "name": "当心扎脚",
+      "category": "警告",
+      "page": 22
+    },
+    {
+      "number": "1-22",
+      "name": "当心有犬",
+      "category": "警告",
+      "page": 22
+    },
+    {
+      "number": "1-23",
+      "name": "当心弧光",
+      "category": "警告",
+      "page": 22
+    },
+    {
+      "number": "1-24",
+      "name": "当心高温表面",
+      "category": "警告",
+      "page": 23
+    },
+    {
+      "number": "1-25",
+      "name": "当心低温",
+      "category": "警告",
+      "page": 23
+    },
+    {
+      "number": "1-26",
+      "name": "当心磁场",
+      "category": "警告",
+      "page": 23
+    },
+    {
+      "number": "1-27",
+      "name": "当心电离辐射",
+      "category": "警告",
+      "page": 23
+    },
+    {
+      "number": "1-28",
+      "name": "当心裂变物质",
+      "category": "警告",
+      "page": 24
+    },
+    {
+      "number": "1-29",
+      "name": "当心激光",
+      "category": "警告",
+      "page": 24
+    },
+    {
+      "number": "1-30",
+      "name": "当心非电离辐射",
+      "category": "警告",
+      "page": 24
+    },
+    {
+      "number": "1-31",
+      "name": "当心叉车和其他场(厂)内机动车辆",
+      "category": "警告",
+      "page": 24
+    },
+    {
+      "number": "1-32",
+      "name": "当心车辆",
+      "category": "警告",
+      "page": 25
+    },
+    {
+      "number": "1-33",
+      "name": "当心火车",
+      "category": "警告",
+      "page": 25
+    },
+    {
+      "number": "1-34",
+      "name": "当心坠落",
+      "category": "警告",
+      "page": 25
+    },
+    {
+      "number": "1-35",
+      "name": "当心绊倒",
+      "category": "警告",
+      "page": 25
+    },
+    {
+      "number": "1-36",
+      "name": "当心跌落",
+      "category": "警告",
+      "page": 26
+    },
+    {
+      "number": "1-37",
+      "name": "当心滑倒",
+      "category": "警告",
+      "page": 26
+    },
+    {
+      "number": "1-38",
+      "name": "当心落水",
+      "category": "警告",
+      "page": 26
+    },
+    {
+      "number": "1-39",
+      "name": "当心缝隙",
+      "category": "警告",
+      "page": 26
+    },
+    {
+      "number": "1-40",
+      "name": "当心卷入",
+      "category": "警告",
+      "page": 27
+    },
+    {
+      "number": "1-41",
+      "name": "当心充电电池",
+      "category": "警告",
+      "page": 27
+    },
+    {
+      "number": "1-42",
+      "name": "当心氧化物",
+      "category": "警告",
+      "page": 27
+    },
+    {
+      "number": "1-43",
+      "name": "当心高压气瓶",
+      "category": "警告",
+      "page": 27
+    },
+    {
+      "number": "1-44",
+      "name": "当心工件移动",
+      "category": "警告",
+      "page": 28
+    },
+    {
+      "number": "1-45",
+      "name": "当心铁丝网",
+      "category": "警告",
+      "page": 28
+    },
+    {
+      "number": "1-46",
+      "name": "当心遥控机械",
+      "category": "警告",
+      "page": 28
+    },
+    {
+      "number": "1-47",
+      "name": "当心电弧",
+      "category": "警告",
+      "page": 28
+    },
+    {
+      "number": "1-48",
+      "name": "当心冰面",
+      "category": "警告",
+      "page": 29
+    },
+    {
+      "number": "1-49",
+      "name": "注意防潮",
+      "category": "警告",
+      "page": 29
+    },
+    {
+      "number": "1-50",
+      "name": "当心摩擦、撞击",
+      "category": "警告",
+      "page": 29
+    },
+    {
+      "number": "1-51",
+      "name": "当心窒息",
+      "category": "警告",
+      "page": 29
+    },
+    {
+      "number": "1-52",
+      "name": "当心有限空间",
+      "category": "警告",
+      "page": 30
+    },
+    {
+      "number": "2-01",
+      "name": "禁止吸烟",
+      "category": "禁止",
+      "page": 30
+    },
+    {
+      "number": "2-02",
+      "name": "禁止烟火",
+      "category": "禁止",
+      "page": 30
+    },
+    {
+      "number": "2-03",
+      "name": "禁止带火种",
+      "category": "禁止",
+      "page": 31
+    },
+    {
+      "number": "2-04",
+      "name": "禁止用水灭火",
+      "category": "禁止",
+      "page": 31
+    },
+    {
+      "number": "2-05",
+      "name": "禁止放置易燃物",
+      "category": "禁止",
+      "page": 31
+    },
+    {
+      "number": "2-06",
+      "name": "禁止阻塞",
+      "category": "禁止",
+      "page": 31
+    },
+    {
+      "number": "2-07",
+      "name": "禁止启动",
+      "category": "禁止",
+      "page": 32
+    },
+    {
+      "number": "2-08",
+      "name": "禁止合闸",
+      "category": "禁止",
+      "page": 32
+    },
+    {
+      "number": "2-09",
+      "name": "禁止转动",
+      "category": "禁止",
+      "page": 32
+    },
+    {
+      "number": "2-10",
+      "name": "禁止叉车和其他场(厂)内机动车辆通行",
+      "category": "禁止",
+      "page": 32
+    },
+    {
+      "number": "2-11",
+      "name": "禁止乘人",
+      "category": "禁止",
+      "page": 33
+    },
+    {
+      "number": "2-12",
+      "name": "禁止靠近",
+      "category": "禁止",
+      "page": 33
+    },
+    {
+      "number": "2-13",
+      "name": "禁止入内",
+      "category": "禁止",
+      "page": 33
+    },
+    {
+      "number": "2-14",
+      "name": "禁止推动",
+      "category": "禁止",
+      "page": 33
+    },
+    {
+      "number": "2-15",
+      "name": "禁止停留",
+      "category": "禁止",
+      "page": 34
+    },
+    {
+      "number": "2-16",
+      "name": "禁止通行",
+      "category": "禁止",
+      "page": 34
+    },
+    {
+      "number": "2-17",
+      "name": "禁止跨越",
+      "category": "禁止",
+      "page": 34
+    },
+    {
+      "number": "2-18",
+      "name": "禁止攀登",
+      "category": "禁止",
+      "page": 34
+    },
+    {
+      "number": "2-19",
+      "name": "禁止跳下",
+      "category": "禁止",
+      "page": 35
+    },
+    {
+      "number": "2-20",
+      "name": "禁止伸出窗外",
+      "category": "禁止",
+      "page": 35
+    },
+    {
+      "number": "2-21",
+      "name": "禁止倚靠",
+      "category": "禁止",
+      "page": 35
+    },
+    {
+      "number": "2-22",
+      "name": "禁止坐卧",
+      "category": "禁止",
+      "page": 35
+    },
+    {
+      "number": "2-23",
+      "name": "禁止蹬踏",
+      "category": "禁止",
+      "page": 36
+    },
+    {
+      "number": "2-24",
+      "name": "禁止触摸",
+      "category": "禁止",
+      "page": 36
+    },
+    {
+      "number": "2-25",
+      "name": "禁止伸入",
+      "category": "禁止",
+      "page": 36
+    },
+    {
+      "number": "2-26",
+      "name": "禁止饮用",
+      "category": "禁止",
+      "page": 36
+    },
+    {
+      "number": "2-27",
+      "name": "禁止抛物",
+      "category": "禁止",
+      "page": 37
+    },
+    {
+      "number": "2-28",
+      "name": "禁止戴手套",
+      "category": "禁止",
+      "page": 37
+    },
+    {
+      "number": "2-29",
+      "name": "禁止穿带钉鞋",
+      "category": "禁止",
+      "page": 37
+    },
+    {
+      "number": "2-30",
+      "name": "禁止开启无线移动通信设备",
+      "category": "禁止",
+      "page": 37
+    },
+    {
+      "number": "2-31",
+      "name": "禁止携带金属物或手表",
+      "category": "禁止",
+      "page": 38
+    },
+    {
+      "number": "2-32",
+      "name": "禁止佩戴心脏起搏器者靠近",
+      "category": "禁止",
+      "page": 38
+    },
+    {
+      "number": "2-33",
+      "name": "禁止植入金属材料者靠近",
+      "category": "禁止",
+      "page": 38
+    },
+    {
+      "number": "2-34",
+      "name": "禁止游泳",
+      "category": "禁止",
+      "page": 38
+    },
+    {
+      "number": "2-35",
+      "name": "禁止滑冰",
+      "category": "禁止",
+      "page": 39
+    },
+    {
+      "number": "2-36",
+      "name": "禁止携带武器及仿真武器",
+      "category": "禁止",
+      "page": 39
+    },
+    {
+      "number": "2-37",
+      "name": "禁止携带托运易燃及易爆物品",
+      "category": "禁止",
+      "page": 39
+    },
+    {
+      "number": "2-38",
+      "name": "禁止携带托运有毒物品及有害液体",
+      "category": "禁止",
+      "page": 39
+    },
+    {
+      "number": "2-39",
+      "name": "禁止携带托运放射性及磁性物品",
+      "category": "禁止",
+      "page": 40
+    },
+    {
+      "number": "2-40",
+      "name": "禁止放置重物",
+      "category": "禁止",
+      "page": 40
+    },
+    {
+      "number": "2-41",
+      "name": "禁止喷水",
+      "category": "禁止",
+      "page": 40
+    },
+    {
+      "number": "2-42",
+      "name": "禁止火灾时使用电梯",
+      "category": "禁止",
+      "page": 40
+    },
+    {
+      "number": "2-43",
+      "name": "禁止行走或驻留",
+      "category": "禁止",
+      "page": 41
+    },
+    {
+      "number": "2-44",
+      "name": "禁止使用未完成的脚手架",
+      "category": "禁止",
+      "page": 41
+    },
+    {
+      "number": "2-45",
+      "name": "禁止改变开关状态",
+      "category": "禁止",
+      "page": 41
+    },
+    {
+      "number": "2-46",
+      "name": "禁止动火作业",
+      "category": "禁止",
+      "page": 41
+    },
+    {
+      "number": "2-47",
+      "name": "禁止燃放烟花爆竹",
+      "category": "禁止",
+      "page": 42
+    },
+    {
+      "number": "2-48",
+      "name": "禁止翻越",
+      "category": "禁止",
+      "page": 42
+    },
+    {
+      "number": "2-49",
+      "name": "禁止酒后作业",
+      "category": "禁止",
+      "page": 42
+    },
+    {
+      "number": "2-50",
+      "name": "禁止超药量作业",
+      "category": "禁止",
+      "page": 42
+    },
+    {
+      "number": "2-51",
+      "name": "禁止电动自行车进入",
+      "category": "禁止",
+      "page": 43
+    },
+    {
+      "number": "3-01",
+      "name": "必须戴防护眼镜",
+      "category": "指令",
+      "page": 43
+    },
+    {
+      "number": "3-02",
+      "name": "必须戴遮光护目镜",
+      "category": "指令",
+      "page": 43
+    },
+    {
+      "number": "3-03",
+      "name": "必须戴口罩",
+      "category": "指令",
+      "page": 44
+    },
+    {
+      "number": "3-04",
+      "name": "必须戴防毒面具",
+      "category": "指令",
+      "page": 44
+    },
+    {
+      "number": "3-05",
+      "name": "必须戴护耳器",
+      "category": "指令",
+      "page": 44
+    },
+    {
+      "number": "3-06",
+      "name": "必须戴安全帽",
+      "category": "指令",
+      "page": 44
+    },
+    {
+      "number": "3-07",
+      "name": "必须戴防护面罩",
+      "category": "指令",
+      "page": 45
+    },
+    {
+      "number": "3-08",
+      "name": "必须戴防护帽",
+      "category": "指令",
+      "page": 45
+    },
+    {
+      "number": "3-09",
+      "name": "必须系安全带",
+      "category": "指令",
+      "page": 45
+    },
+    {
+      "number": "3-10",
+      "name": "必须穿救生衣",
+      "category": "指令",
+      "page": 45
+    },
+    {
+      "number": "3-11",
+      "name": "必须穿防护服",
+      "category": "指令",
+      "page": 46
+    },
+    {
+      "number": "3-12",
+      "name": "必须戴防护手套",
+      "category": "指令",
+      "page": 46
+    },
+    {
+      "number": "3-13",
+      "name": "必须穿防护鞋",
+      "category": "指令",
+      "page": 46
+    },
+    {
+      "number": "3-14",
+      "name": "必须穿防静电鞋",
+      "category": "指令",
+      "page": 46
+    },
+    {
+      "number": "3-15",
+      "name": "必须洗手",
+      "category": "指令",
+      "page": 47
+    },
+    {
+      "number": "3-16",
+      "name": "必须加锁",
+      "category": "指令",
+      "page": 47
+    },
+    {
+      "number": "3-17",
+      "name": "必须接地",
+      "category": "指令",
+      "page": 47
+    },
+    {
+      "number": "3-18",
+      "name": "必须拔出插头",
+      "category": "指令",
+      "page": 47
+    },
+    {
+      "number": "3-19",
+      "name": "必须握住扶手带",
+      "category": "指令",
+      "page": 48
+    },
+    {
+      "number": "3-20",
+      "name": "必须检查防护装置",
+      "category": "指令",
+      "page": 48
+    },
+    {
+      "number": "3-21",
+      "name": "必须消除静电",
+      "category": "指令",
+      "page": 48
+    },
+    {
+      "number": "3-22",
+      "name": "必须通风",
+      "category": "指令",
+      "page": 48
+    },
+    {
+      "number": "3-23",
+      "name": "必须阅读使用说明书",
+      "category": "指令",
+      "page": 49
+    },
+    {
+      "number": "3-24",
+      "name": "必须使用隔绝式呼吸器",
+      "category": "指令",
+      "page": 49
+    },
+    {
+      "number": "3-25",
+      "name": "必须固定气瓶",
+      "category": "指令",
+      "page": 49
+    },
+    {
+      "number": "4-01",
+      "name": "安全出口",
+      "category": "提示",
+      "page": 50
+    },
+    {
+      "number": "4-02",
+      "name": "避险处",
+      "category": "提示",
+      "page": 50
+    },
+    {
+      "number": "4-03",
+      "name": "应急避难场所",
+      "category": "提示",
+      "page": 50
+    },
+    {
+      "number": "4-04",
+      "name": "紧急集合点",
+      "category": "提示",
+      "page": 51
+    },
+    {
+      "number": "4-05",
+      "name": "可动火区",
+      "category": "提示",
+      "page": 51
+    },
+    {
+      "number": "4-06",
+      "name": "击碎板面",
+      "category": "提示",
+      "page": 51
+    },
+    {
+      "number": "4-07",
+      "name": "急救点",
+      "category": "提示",
+      "page": 51
+    },
+    {
+      "number": "4-08",
+      "name": "应急电话",
+      "category": "提示",
+      "page": 52
+    },
+    {
+      "number": "4-09",
+      "name": "紧急医疗站",
+      "category": "提示",
+      "page": 52
+    },
+    {
+      "number": "4-10",
+      "name": "洗眼台",
+      "category": "提示",
+      "page": 52
+    },
+    {
+      "number": "4-11",
+      "name": "安全淋浴设施",
+      "category": "提示",
+      "page": 52
+    }
+  ],
+  "categories": {
+    "警告": 52,
+    "禁止": 51,
+    "指令": 25,
+    "提示": 11
+  }
+}
